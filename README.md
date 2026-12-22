@@ -25,8 +25,7 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
 
 - 🏢 **AI Engineer, R&D at [Hasaki](https://hasaki.vn)**
 - 🎓 **M.Sc. in AI at VNUHCM – University of Science**, researching Vietnamese–English code-switched speech recognition
-- 🏆 **Top 2 + Best Methodology Report** at the MICCAI SurgVU 2024 challenge
-- 🏃 Off the clock: half marathons, badminton, manhua and side projects
+- 🏃 Off the clock: running, badminton, manhua and side projects
 
 ---
 
