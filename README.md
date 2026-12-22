@@ -30,16 +30,6 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
 
 ---
 
---|---|
-| 📞 **Voice agent** | Vietnamese agents that call customers, understand what they need and log the outcome | **~1,000 calls / day** |
-| 🖼️ **Task verification with a VLM** | Checks the photos staff submit for daily tasks and says whether each was done right | **Tens of thousands of checks** |
-| 📏 **Garment measurement for QC** | Measures garments automatically at QC stations with a camera and computer vision | **Dozens of QC stations** |
-| 🙂 **Customer face ID** | Recognises returning customers by face, with anti-spoofing | **Thousands of requests / day** |
-| 📈 **Market price monitoring** | Tracks product prices across many websites daily, with dashboards and reports | **Hundreds of thousands of checks / day** |
-
-<sub>In-house systems, so the code is private. Happy to walk through the design in an interview.</sub>
-
----
 
 ### 🛠️ Side products with real users
 
