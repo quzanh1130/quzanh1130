@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d5c,50:0e7490,100:22d3ee&height=200&section=header&text=Quoc%20Anh%20Nguyen&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Voice%20agents%20%C2%B7%20Vision%20%C2%B7%20Production%20ML&descAlignY=58&descSize=17" alt="Quoc Anh Nguyen, AI Engineer" width="100%" />
 
 <a href="https://portfolio.quocanh.site">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+Speech+%C2%B7+Computer+vision;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR;Top+2+%C2%B7+MICCAI+SurgVU+2024;Building+ReadSpeech+%26+LearnEN+on+the+side" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+Speech+%C2%B7+Computer+vision;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR;Building+ReadSpeech+%26+LearnEN+on+the+side" alt="What I build" />
 </a>
 
 <p>
@@ -50,7 +50,7 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
 ### 📄 Research
 
 - **Language-Supervised Decoding for Vietnamese–English Medical Code-Switched ASR**, AIRoSIP 2026 (first author) · [DOI](https://doi.org/10.1109/AIRoSIP71802.2026.11741499)
-- **Intuitive Surgical SurgToolLoc and SurgVU Challenges Results: 2022–2025**, MICCAI · team InspireLab (tool detection 2nd, task recognition 5th) · [code](https://github.com/quzanh1130/SurgVU2024-Category-2-Submission)
+- **Intuitive Surgical SurgToolLoc and SurgVU Challenges Results: 2022–2025**, MICCAI · [code](https://github.com/quzanh1130/SurgVU2024-Category-2-Submission)
 - **Content-Based Food Image Retrieval Using Pre-Trained Neural Network Models**, ICIIT 2025
 - **Autonomous driving under rain** (deraining autoencoder + end-to-end steering on a Raspberry Pi 4), ICIIT 2023 · 22 citations
 
