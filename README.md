@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d5c,50:0e7490,100:22d3ee&height=200&section=header&text=Quoc%20Anh%20Nguyen&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Voice%20agents%20%C2%B7%20Vision%20%C2%B7%20Production%20ML&descAlignY=58&descSize=17" alt="Quoc Anh Nguyen, AI Engineer" width="100%" />
 
 <a href="https://portfolio.quocanh.site">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=Voice+agents+on+~1%2C000+real+calls+a+day;VLMs+that+check+tens+of+thousands+of+tasks;Computer+vision+on+the+factory+floor;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+Speech+%C2%B7+Computer+vision;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR;Top+2+%C2%B7+MICCAI+SurgVU+2024;Building+ReadSpeech+%26+LearnEN+on+the+side" alt="What I build" />
 </a>
 
 <p>
@@ -23,17 +23,14 @@
 
 I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things people actually use. I care about the whole path, from understanding the problem to shipping it and keeping it running.
 
-- 🏢 **AI Engineer, R&D at [Hasaki](https://hasaki.vn)**, building production AI for a cosmetics and beauty retail chain
+- 🏢 **AI Engineer, R&D at [Hasaki](https://hasaki.vn)**
 - 🎓 **M.Sc. in AI at VNUHCM – University of Science**, researching Vietnamese–English code-switched speech recognition
 - 🏆 **Top 2 + Best Methodology Report** at the MICCAI SurgVU 2024 challenge
 - 🏃 Off the clock: half marathons, badminton, manhua and side projects
 
 ---
 
-### 🚀 Running in production
-
-| System | What it does | Scale |
-|---|---|---|
+--|---|
 | 📞 **Voice agent** | Vietnamese agents that call customers, understand what they need and log the outcome | **~1,000 calls / day** |
 | 🖼️ **Task verification with a VLM** | Checks the photos staff submit for daily tasks and says whether each was done right | **Tens of thousands of checks** |
 | 📏 **Garment measurement for QC** | Measures garments automatically at QC stations with a camera and computer vision | **Dozens of QC stations** |
