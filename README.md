@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d5c,50:0e7490,100:22d3ee&height=200&section=header&text=Quoc%20Anh%20Nguyen&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Voice%20agents%20%C2%B7%20Vision%20%C2%B7%20Production%20ML&descAlignY=58&descSize=17" alt="Quoc Anh Nguyen, AI Engineer" width="100%" />
 
 <a href="https://portfolio.quocanh.site">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+Speech+%C2%B7+Computer+vision;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR;Building+ReadSpeech+%26+LearnEN+on+the+side" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=0E7490&center=true&vCenter=true&width=620&lines=LLM+agents+%C2%B7+Speech+%C2%B7+Computer+vision;M.Sc.+AI+%40+HCMUS+%C2%B7+Vietnamese%E2%80%93English+ASR;Building+ReadSpeech+on+the+side" alt="What I build" />
 </a>
 
 <p>
@@ -30,17 +30,13 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
 ---
 
 
-### 🛠️ Side products with real users
+### 🛠️ Side project with real users
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h4>🔊 <a href="https://chromewebstore.google.com/detail/readspeech/fphaknnfkgaaabmgphoggnhfpbcljoib">ReadSpeech</a></h4>
       Chrome extension that reads Vietnamese web novels aloud and highlights each word. Runs fully on-device (ONNX + WebGPU): no account, nothing sent anywhere.
-    </td>
-    <td width="50%" valign="top">
-      <h4>📚 <a href="https://hoc.quocanh.site/">LearnEN</a></h4>
-      <!-- Daily IELTS practice: vocabulary, listening and dictation, with AI feedback on Writing and Speaking. Self-hosted on a Jetson behind Cloudflare. -->
     </td>
   </tr>
 </table>
