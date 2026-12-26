@@ -40,7 +40,7 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
     </td>
     <td width="50%" valign="top">
       <h4>📚 <a href="https://hoc.quocanh.site/">LearnEN</a></h4>
-      Daily IELTS practice: vocabulary, listening and dictation, with AI feedback on Writing and Speaking. Self-hosted on a Jetson behind Cloudflare.
+      <!-- Daily IELTS practice: vocabulary, listening and dictation, with AI feedback on Writing and Speaking. Self-hosted on a Jetson behind Cloudflare. -->
     </td>
   </tr>
 </table>
