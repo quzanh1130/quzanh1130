@@ -23,7 +23,7 @@
 
 I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things people actually use. I care about the whole path, from understanding the problem to shipping it and keeping it running.
 
-- 🏢 **AI Engineer, R&D at [Hasaki](https://hasaki.vn)**
+- 🏢 **AI Engineer**
 - 🎓 **M.Sc. in AI at VNUHCM – University of Science**, researching Vietnamese–English code-switched speech recognition
 - 🏃 Off the clock: running, badminton, manhua and side projects
 
@@ -44,15 +44,6 @@ I'm an AI engineer in Ho Chi Minh City who likes turning ideas into things peopl
     </td>
   </tr>
 </table>
-
----
-
-### 📄 Research
-
-- **Language-Supervised Decoding for Vietnamese–English Medical Code-Switched ASR**, AIRoSIP 2026 (first author) · [DOI](https://doi.org/10.1109/AIRoSIP71802.2026.11741499)
-- **Intuitive Surgical SurgToolLoc and SurgVU Challenges Results: 2022–2025**, MICCAI · [code](https://github.com/quzanh1130/SurgVU2024-Category-2-Submission)
-- **Content-Based Food Image Retrieval Using Pre-Trained Neural Network Models**, ICIIT 2025
-- **Autonomous driving under rain** (deraining autoencoder + end-to-end steering on a Raspberry Pi 4), ICIIT 2023 · 22 citations
 
 ---
 
